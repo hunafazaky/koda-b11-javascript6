@@ -48,13 +48,13 @@ Mengubah angka desimal menjadi bilangan bulat dan mengembalikannya sebagai data 
 Mengubah angka menjadi nilai exponensial dan mengembalikannya sebagai data baru.
 
 ### Method pada Date
-16. **Date.getFullYear():** 
+14. **Date.getFullYear():** 
 Mengembalikan tahun dalam bentuk number yang terletak pada data Date yang diberikan.
 
-14. **Date.getMonth():** 
+15. **Date.getMonth():** 
 Mengembalikan bulan dalam bentuk number (0 - 11, mulai dari Januari) yang terletak pada data Date yang diberikan.
 
-15. **Date.getDay():** 
+16. **Date.getDay():** 
 Mengembalikan hari dalam bentuk number (0 - 6, mulai dari Minggu) yang terletak pada data Date yang diberikan.
 
 17. **Date.getHours():** 
